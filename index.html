@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor y Calculadora</title>
+</head>
+<body>
+
+   <h1>💰 Conversor de Divisas Bidireccional</h1>
+    <div id="conversor">
+        
+        <button id="btn-alternar" onclick="alternarDireccion()">USD ⮕ DOP</button>
+        
+        <br><br>
+
+        <label id="label-origen" for="monto-origen">Monto en Dólares (USD):</label>
+        <input type="number" id="monto-origen" value="1">
+        
+        <button onclick="convertirDivisa()">Convertir</button>
+        
+        <p>Tasa de cambio: <span id="tasa">Cargando...</span></p>
+        
+        <h2>Resultado: <span id="resultado-monto">... DOP</span></h2>
+    </div>
+
+    <hr>
+
+    <h1>🔢 Calculadora Básica</h1>
+    <div id="calculadora">
+        <input type="number" id="num1" placeholder="Primer número">
+        <select id="operacion">
+            <option value="sumar">+</option>
+            <option value="restar">-</option>
+            <option value="multiplicar">x</option>
+            <option value="dividir">/</option>
+        </select>
+        <input type="number" id="num2" placeholder="Segundo número">
+        <button onclick="calcular()">=</button>
+        <h3>Resultado: <span id="resultado-calculadora">0</span></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
